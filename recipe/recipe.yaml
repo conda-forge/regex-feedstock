@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2026.12.32"
+  version: "2027.1.1"
 
 package:
   name: regex
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/r/regex/regex-${{ version }}.tar.gz
-  sha256: cfbc5e9c225da35b048d3db929e2ab554489b734e481310fe60df1b56b91ab86
+  sha256: fc52c2e59c571e48a02dea02f6e9f28cc4e0a07eac92d007789a02da817e0772
 
 build:
   number: 0
